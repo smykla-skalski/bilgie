@@ -40,7 +40,7 @@ jobs:
           go-version-file: go.mod
 
       - name: Install nilaway
-        run: go install go.uber.org/nilaway/cmd/nilaway@v0.0.0-20270101022116-c8085880f38d
+        run: go install go.uber.org/nilaway/cmd/nilaway@v0.0.0-20270101221104-332687f0e473
 
       - name: Run nilaway
         run: |
